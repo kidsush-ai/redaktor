@@ -1,0 +1,6 @@
+{
+  "name": "КадрCut — Нарезка Shorts и TikTok",
+  "description": "Настольная студия для автоматической нарезки любого видео на вертикальные фрагменты для YouTube Shorts и TikTok.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
